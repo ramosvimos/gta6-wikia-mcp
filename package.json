@@ -1,0 +1,31 @@
+{
+  "name": "gta6-wikia-mcp",
+  "version": "1.0.0",
+  "description": "Unofficial read-only MCP server & Spoiler-Free Agent Skill for Grand Theft Auto VI — 978 Leonida map locations, 91 story missions, 22 safe codes, 10 console cheats, and 55 PS5/Xbox trophies powered by gta6wikia.app.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "gta6-wikia-mcp": "./src/stdio.js"
+  },
+  "scripts": {
+    "sync": "node scripts/sync-data.mjs",
+    "test": "node --test test/mcp.test.mjs",
+    "stdio": "node src/stdio.js",
+    "dev": "npx wrangler dev",
+    "deploy": "npx wrangler deploy"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "gta6",
+    "gta-6",
+    "grand-theft-auto-vi",
+    "agent-skill",
+    "cloudflare-workers",
+    "gaming"
+  ],
+  "homepage": "https://gta6wikia.app",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

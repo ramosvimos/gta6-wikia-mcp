@@ -1,0 +1,11 @@
+name = "gta6-wikia-mcp"
+main = "src/worker.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+SITE_URL = "https://gta6wikia.app"
+
+# Uncomment after adding mcp.gta6wikia.app in Cloudflare DNS:
+# [[routes]]
+# pattern = "mcp.gta6wikia.app"
+# custom_domain = true
